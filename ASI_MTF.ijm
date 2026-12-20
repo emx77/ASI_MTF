@@ -108,6 +108,7 @@ for (j=0; j<dy; j++) {
   // loop over all pixels in row 
   // and calculate local derivative
   for (i=1; i<dx-1; i++) {
+  // Sample on integer pixels
     xp =i+x0+0.5;
     yp =j+y0+0.5;
     cm= getPixel(xp-1, yp);
