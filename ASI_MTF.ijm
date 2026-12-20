@@ -1,7 +1,7 @@
 print("");
 print("ASI_MTF");
 print("version: 1.0.4");
-print("date: 20201020");
+print("date: 20261220");
 print("Author: Erik Maddox, Amsterdam Scientific Instruments B.V.");
 print("");
 
