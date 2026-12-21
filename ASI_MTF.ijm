@@ -109,8 +109,8 @@ for (j=0; j<dy; j++) {
   // and calculate local derivative
   for (i=1; i<dx-1; i++) {
   // Sample on integer pixels
-    xp =i+x0+0.5;
-    yp =j+y0+0.5;
+    xp =i+x0;
+    yp =j+y0;
     cm= getPixel(xp-1, yp);
     c0 = getPixel(xp,yp);
     cp = getPixel(xp+1,yp);
